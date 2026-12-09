@@ -1,0 +1,1 @@
+<a {{ $attributes->merge(['class' => 'block w-full px-4 py-2 text-start text-sm font-medium leading-5 text-slate-700 hover:bg-sky-500/10 hover:text-sky-900 focus:outline-none focus:bg-sky-500/10 transition duration-150 ease-in-out']) }}>{{ $slot }}</a>
